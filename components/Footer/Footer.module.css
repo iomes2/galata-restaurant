@@ -1,0 +1,141 @@
+.footer {
+  background: var(--color-bg-secondary);
+  border-top: 1px solid rgba(201, 168, 76, 0.1);
+  margin-top: 4rem;
+}
+
+.top {
+  padding: 5rem 0;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 4rem;
+}
+
+.brand {
+  max-width: 300px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.logoImageWrapper {
+  position: relative;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid var(--color-gold-border);
+}
+
+.logoText {
+  font-family: var(--font-logo);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-gold);
+  letter-spacing: 0.05em;
+}
+
+.tagline {
+  color: var(--color-cream-dim);
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.socialLink {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--color-gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold);
+  font-size: 0.8rem;
+  transition: var(--transition-med);
+}
+
+.socialLink:hover {
+  background: var(--color-gold);
+  color: var(--color-bg);
+  transform: translateY(-3px);
+}
+
+.title {
+  color: var(--color-cream);
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.links li, .links a {
+  color: var(--color-cream-dim);
+  font-size: 0.9rem;
+  transition: var(--transition-fast);
+}
+
+.links a:hover {
+  color: var(--color-gold);
+}
+
+.bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 1.5rem 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.bottomContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bottomContainer p {
+  font-size: 0.8rem;
+  color: var(--color-cream-muted);
+}
+
+.madeIn {
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr 1fr;
+  }
+  .brand {
+    grid-column: 1 / -1;
+    max-width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .bottomContainer {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+}

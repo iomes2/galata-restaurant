@@ -1,0 +1,296 @@
+.main {
+  padding-top: 120px;
+}
+
+.sectionLabel {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+/* ========== Story ========== */
+.storySection {
+  padding: clamp(3rem, 8vw, 6rem) 0;
+  position: relative;
+}
+
+.storySection::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: 4rem;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, var(--color-gold-border));
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.storyMarker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+.markerLabel {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+}
+
+.markerLine {
+  width: 24px;
+  height: 60px;
+}
+
+.storyBody {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.storyBody p {
+  font-family: var(--font-accent);
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  line-height: 1.75;
+  color: var(--color-cream-dim);
+  font-weight: 300;
+}
+
+.storyLead {
+  color: var(--color-cream) !important;
+}
+
+.dropCap {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 4.2em;
+  line-height: 0.85;
+  padding: 0.1em 0.15em 0 0;
+  color: var(--color-gold);
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* ========== Values ========== */
+.valuesSection {
+  padding: clamp(4rem, 9vw, 7rem) 0;
+  position: relative;
+  border-top: 1px solid rgba(212, 163, 115, 0.12);
+  border-bottom: 1px solid rgba(212, 163, 115, 0.12);
+  background:
+    radial-gradient(circle at 15% 0%, rgba(212, 163, 115, 0.05), transparent 40%),
+    radial-gradient(circle at 85% 100%, rgba(212, 163, 115, 0.04), transparent 40%);
+}
+
+.valuesHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: clamp(3rem, 5vw, 5rem);
+  max-width: 640px;
+}
+
+.valuesTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--color-cream);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: clamp(2rem, 4vw, 4rem);
+}
+
+.valueCard {
+  position: relative;
+  padding: 0.5rem 0;
+}
+
+.valueIndex {
+  position: absolute;
+  top: -1rem;
+  right: 0;
+  font-family: var(--font-accent);
+  font-size: 3.5rem;
+  font-style: italic;
+  color: var(--color-gold);
+  opacity: 0.18;
+  line-height: 1;
+}
+
+.valueOrnament {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 1.25rem;
+  opacity: 0.85;
+}
+
+.valueTitle {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--color-cream);
+  margin: 0 0 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.valueDesc {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-cream-muted);
+  font-weight: 300;
+  margin: 0;
+}
+
+/* ========== Chef ========== */
+.chefSection {
+  padding: clamp(4rem, 9vw, 8rem) 0;
+}
+
+.chefGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.chefImageWrap {
+  position: relative;
+}
+
+.chefImageInner {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  filter: grayscale(0.05) contrast(1.02);
+}
+
+.chefImageInner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(212, 163, 115, 0.3);
+  pointer-events: none;
+  z-index: 2;
+  margin: 12px;
+}
+
+.chefImageInner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 60%, rgba(26, 19, 17, 0.6));
+  pointer-events: none;
+  z-index: 1;
+}
+
+.chefCaption {
+  position: absolute;
+  bottom: -0.5rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: var(--font-accent);
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--color-cream-muted);
+  letter-spacing: 0.05em;
+}
+
+.chefText {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.chefName {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-cream);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.chefRole {
+  font-family: var(--font-accent);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--color-gold);
+  margin: 0;
+  letter-spacing: 0.05em;
+}
+
+.chefQuote {
+  position: relative;
+  margin: 1.5rem 0 0;
+  padding: 0 0 0 1.5rem;
+  border-left: 1px solid var(--color-gold-border);
+  font-family: var(--font-accent);
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  line-height: 1.55;
+  font-style: italic;
+  color: var(--color-cream-dim);
+  font-weight: 300;
+}
+
+.quoteMark {
+  position: absolute;
+  top: -0.6rem;
+  left: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 3rem;
+  color: var(--color-gold);
+  line-height: 1;
+  opacity: 0.6;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 900px) {
+  .chefGrid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .chefImageWrap {
+    max-width: 400px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .storyGrid {
+    grid-template-columns: 40px 1fr;
+    gap: 1rem;
+  }
+
+  .valueIndex {
+    font-size: 2.5rem;
+  }
+}

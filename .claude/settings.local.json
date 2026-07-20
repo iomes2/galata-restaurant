@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(brew list *)",
+      "Bash(python3 -c \"import fitz; print\\('pymupdf ok'\\)\")",
+      "Bash(python3 -c \"import pypdf; print\\('pypdf ok'\\)\")",
+      "Bash(python3 -c \"import PyPDF2; print\\('pypdf2 ok'\\)\")",
+      "Bash(python3 -c \"import pdfminer; print\\('pdfminer ok'\\)\")",
+      "Bash(pip3 --version)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3)",
+      "Bash(file /Users/renan/Desktop/projetos/galata-restaurant/public/*.jpg)",
+      "Bash(cp \"assets/galata.restaurant.lux/DWUFmpiDGs5/DWUFmpiDGs5_2.jpg\" \"menu-pizza.jpg\")",
+      "Bash(cp \"assets/galata.restaurant.lux/DZK514mMc4Y/DZK514mMc4Y.jpg\" \"menu-grill.jpg\")",
+      "Bash(cp \"assets/galata.restaurant.lux/DVJKg0fDJLO/DVJKg0fDJLO_1.jpg\" \"menu-burger.jpg\")",
+      "Bash(cp \"assets/galata.restaurant.lux/DYxfwYghmwA/DYxfwYghmwA.jpg\" \"menu-baklava.jpg\")",
+      "Bash(python3 assemble_menu.py)",
+      "Bash(md5 menu-*.jpg)",
+      "Bash(md5 \"assets/galata.restaurant.lux/DVJKg0fDJLO/DVJKg0fDJLO_1.jpg\")",
+      "WebSearch",
+      "WebFetch(domain:wolt.com)",
+      "Bash(cp \"assets/galata.restaurant.lux/DW9nzb8jOJO/DW9nzb8jOJO_cover.jpg\" \"storefront.jpg\")",
+      "Bash(cp \"assets/galata.restaurant.lux/DYIQwVzjE20/DYIQwVzjE20.jpg\" \"chef-berat.jpg\")",
+      "Bash(mkdir -p /Users/renan/Desktop/projetos/galata-restaurant/components/PostcardHero)",
+      "Bash(md5 public/chef-berat.jpg)",
+      "Bash(md5 \"public/assets/galata.restaurant.lux/DYaUDe-MpM-/DYaUDe-MpM-.jpg\")",
+      "Bash(md5 \"public/assets/galata.restaurant.lux/DYIQwVzjE20/DYIQwVzjE20.jpg\")"
+    ]
+  }
+}

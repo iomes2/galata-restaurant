@@ -1,0 +1,797 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "menu": "Menü",
+    "reservations": "Rezervasyon",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "reserve_cta": "Masa Ayır"
+  },
+  "hero": {
+    "eyebrow": "Türk ve Akdeniz Mutfağı",
+    "scroll": "Keşfedin",
+    "tagline": "Eşsiz bir mutfak deneyimi",
+    "tagline2": "Lüksemburg'un kalbinde",
+    "subtitle": "Türk ve Akdeniz mutfağının otantik tatları, olağanüstü bir atmosferde.",
+    "cta_primary": "Masa Ayır",
+    "cta_secondary": "Menüyü İncele"
+  },
+  "featured": {
+    "title": "Özel Lezzetlerimiz",
+    "subtitle": "Özenle seçilmiş malzemelerle tutkuyla hazırlanan yemekler"
+  },
+  "about_preview": {
+    "label": "Hikayemiz",
+    "title": "Nesilden nesile aktarılan bir tutku",
+    "description": "İstanbul'da doğan Galata restoran, Türkiye'nin otantik lezzetlerini ve mutfak geleneklerini Lüksemburg'a taşıyor. Size unutulmaz bir deneyim sunmak için her yemek bir hikaye anlatır, her malzeme özenle seçilir.",
+    "cta": "Daha fazla bilgi"
+  },
+  "menu": {
+    "title": "Menümüz",
+    "subtitle": "Fırında pizzalar, anında ızgara kebaplar ve Türk mutfağının klasikleri — her gün taze hazırlanır",
+    "highlights": {
+      "title": "Favorilerimiz",
+      "subtitle": "Müşterilerimizin en çok tercih ettiği lezzetler, Lüksemburg mutfağımızdan",
+      "items": [
+        {
+          "name": "Pizza Galata",
+          "description": "Domates sosu, mozzarella, hindi jambonu, tatlı sos, salam",
+          "price": "20,00",
+          "image": "/menu-pizza.jpg"
+        },
+        {
+          "name": "Adana Kebap",
+          "description": "Baharatlı ızgara kıyma şiş, pilav, taze salata ve patates kızartması ile servis edilir",
+          "price": "18,00",
+          "image": "/menu-grill.jpg"
+        },
+        {
+          "name": "Lahmacun",
+          "description": "İnce ve çıtır hamur, baharatlı kıyma, taze salata ve limonla servis edilir",
+          "price": "16,00",
+          "image": "/menu-lahmacun.jpg"
+        },
+        {
+          "name": "Baklava",
+          "description": "Çıtır yufka, fıstık ve bal şerbeti, Türk çayı eşliğinde",
+          "price": "5,00",
+          "image": "/menu-baklava.jpg"
+        }
+      ]
+    },
+    "categories": {
+      "pizza": {
+        "title": "Pizzalar",
+        "note": "Ekstralar: et 3,50€ · sebze 2,50€ · peynir 2,50€ · yumurta 2€ · jalapeño 2€ · jambon 3€",
+        "items": [
+          {
+            "name": "Margherita",
+            "description": "Domates sosu, mozzarella",
+            "priceM": "15",
+            "priceL": "26"
+          },
+          {
+            "name": "Classic",
+            "description": "Domates sosu, mozzarella, sığır sosisi, mantar, mısır",
+            "priceM": "18",
+            "priceL": "29"
+          },
+          {
+            "name": "Tuna",
+            "description": "Domates sosu, mozzarella, ton balığı, soğan",
+            "priceM": "17,5",
+            "priceL": "29"
+          },
+          {
+            "name": "Salami",
+            "description": "Domates sosu, mozzarella, salam",
+            "priceM": "17",
+            "priceL": "27"
+          },
+          {
+            "name": "Pizza Mix",
+            "description": "Domates sosu, mozzarella, sığır sosisi, mantar, zeytin, yeşil ve kırmızı biber, mısır",
+            "priceM": "19",
+            "priceL": "30"
+          },
+          {
+            "name": "Vegetarian",
+            "description": "Domates sosu, mozzarella, zeytin, mantar, yeşil biber, mısır",
+            "priceM": "17",
+            "priceL": "27"
+          },
+          {
+            "name": "Pizza Kebab",
+            "description": "Domates sosu, kebap eti, mozzarella, soğan, taze domates",
+            "priceM": "19",
+            "priceL": "30"
+          },
+          {
+            "name": "Pizza Sucuk",
+            "description": "Domates sosu, mozzarella, sucuk",
+            "priceM": "16",
+            "priceL": "30"
+          },
+          {
+            "name": "Sovayarde",
+            "description": "Hafif krema, mozzarella, hindi jambonu, patates, keçi peyniri",
+            "priceM": "18",
+            "priceL": "34"
+          },
+          {
+            "name": "Pizza Galata",
+            "description": "Domates sosu, mozzarella, hindi jambonu, tatlı sos, salam",
+            "priceM": "20",
+            "priceL": "30"
+          },
+          {
+            "name": "Four Seasons Pizza",
+            "description": "Domates sosu, mozzarella, zeytin, jambon, biber, mantar",
+            "priceM": "18",
+            "priceL": "29"
+          },
+          {
+            "name": "Four Cheese Pizza",
+            "description": "Hafif krema, mozzarella, keçi peyniri, cheddar, reblochon",
+            "priceM": "18",
+            "priceL": "29"
+          },
+          {
+            "name": "Pizza Favorite",
+            "description": "Domates sosu, mozzarella, sığır sosisi, biber, jalapeño, zeytin",
+            "priceM": "18",
+            "priceL": "30"
+          },
+          {
+            "name": "Mushroom Pizza",
+            "description": "Domates sosu, mozzarella, mantar",
+            "priceM": "16",
+            "priceL": "27"
+          },
+          {
+            "name": "Hawaiian Pizza",
+            "description": "Domates sosu veya krema, mozzarella, hindi jambonu, ananas",
+            "priceM": "17",
+            "priceL": "28"
+          },
+          {
+            "name": "Ham Pizza",
+            "description": "Domates sosu, mozzarella, hindi jambonu",
+            "priceM": "18",
+            "priceL": "28"
+          },
+          {
+            "name": "BBQ Chicken",
+            "description": "Domates sosu, BBQ tavuk, mozzarella, mantar, zeytin, yeşil biber, mısır",
+            "priceM": "20",
+            "priceL": "32"
+          }
+        ]
+      },
+      "pide": {
+        "title": "Pide & Lahmacun",
+        "items": [
+          {
+            "name": "Cheese Pide",
+            "description": "Peynirli pide",
+            "price": "15,00"
+          },
+          {
+            "name": "Minced Meat Pide",
+            "description": "Kıyma, yeşil biber, domates, soğan, maydanoz",
+            "price": "20,00"
+          },
+          {
+            "name": "Mixed Pide",
+            "description": "Kıyma, biber, domates, maydanoz, sucuk, mozzarella",
+            "price": "22,00"
+          },
+          {
+            "name": "Sucuk Pide",
+            "description": "Sucuk, mozzarella",
+            "price": "17,00"
+          },
+          {
+            "name": "Kuşbaşı Pide",
+            "description": "Kuşbaşı dana eti, biber, domates, soğan, maydanoz",
+            "price": "20,00"
+          },
+          {
+            "name": "Lahmacun",
+            "description": "Kıyma, soğan, biber, domates, maydanoz",
+            "price": "16,00"
+          }
+        ]
+      },
+      "wraps": {
+        "title": "Dürüm & Sandviçler",
+        "subtitle": "Tek başına ya da patates kızartması ve içecekle menü olarak servis edilir",
+        "items": [
+          {
+            "name": "Kebap",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Dürüm",
+            "priceSingle": "8,50",
+            "priceMenu": "14,50"
+          },
+          {
+            "name": "Cordon Bleu",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Türk Sosisi",
+            "priceSingle": "8,50",
+            "priceMenu": "14,00"
+          },
+          {
+            "name": "Adana Kebap",
+            "priceSingle": "9,50",
+            "priceMenu": "15,50"
+          },
+          {
+            "name": "Tavuk Şiş",
+            "priceSingle": "9,50",
+            "priceMenu": "15,00"
+          },
+          {
+            "name": "Kebap Pizza",
+            "priceSingle": "10,00",
+            "priceMenu": "16,00"
+          },
+          {
+            "name": "Köfte",
+            "priceSingle": "9,50",
+            "priceMenu": "15,50"
+          },
+          {
+            "name": "Falafel",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Meksika Sandviç",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Dana Cevapcici",
+            "priceSingle": "10,00",
+            "priceMenu": "17,50"
+          },
+          {
+            "name": "Kuzu Şiş",
+            "priceSingle": "10,50",
+            "priceMenu": "18,00"
+          }
+        ]
+      },
+      "burgers": {
+        "title": "Burgerler",
+        "subtitle": "Tek başına ya da patates kızartması ve içecekle menü olarak servis edilir",
+        "items": [
+          {
+            "name": "Hamburger",
+            "priceSingle": "7,50",
+            "priceMenu": "12,50"
+          },
+          {
+            "name": "Cheeseburger",
+            "priceSingle": "8,50",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Tavuk Tenders",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Chicken Burger",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Balık Burger",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Big Burger",
+            "priceSingle": "12,50",
+            "priceMenu": "18,00"
+          }
+        ]
+      },
+      "sides": {
+        "title": "Yan Ürünler",
+        "items": [
+          {
+            "name": "Nugget",
+            "price": "7pcs 7,50€ / 11pcs 12,00€"
+          },
+          {
+            "name": "Tavuk Kanat",
+            "price": "6pcs 9,00€ / 8pcs 13,00€"
+          },
+          {
+            "name": "Kebap Kutusu",
+            "price": "10,00€"
+          },
+          {
+            "name": "Soğan Halkası",
+            "price": "7pcs 6,00€ / 10pcs 8,00€"
+          },
+          {
+            "name": "Patates Kızartması",
+            "price": "Küçük 4,50€ / Büyük 6,00€"
+          },
+          {
+            "name": "Tavuk Tenders",
+            "price": "5pcs 7,50€ / 8pcs 11,00€"
+          },
+          {
+            "name": "Mozzarella Çubuğu",
+            "price": "5pcs 6,00€ / 8pcs 8,00€"
+          }
+        ]
+      },
+      "plates": {
+        "title": "Tabaklar",
+        "subtitle": "Pilav, taze salata ve patates kızartması ile servis edilir",
+        "items": [
+          {
+            "name": "Kebap",
+            "price": "15,00"
+          },
+          {
+            "name": "Adana",
+            "price": "18,00"
+          },
+          {
+            "name": "Falafel",
+            "price": "15,00"
+          },
+          {
+            "name": "Köfte",
+            "price": "18,00"
+          },
+          {
+            "name": "Cevapcici",
+            "price": "18,00"
+          },
+          {
+            "name": "Meksika",
+            "price": "15,00"
+          },
+          {
+            "name": "Nugget",
+            "price": "13,00"
+          },
+          {
+            "name": "Tavuk Kanat",
+            "price": "16,00"
+          },
+          {
+            "name": "Fishburger",
+            "price": "17,00"
+          },
+          {
+            "name": "Köri Tavuk",
+            "price": "18,00"
+          },
+          {
+            "name": "Cheeseburger",
+            "price": "16,00"
+          },
+          {
+            "name": "Hamburger",
+            "price": "14,00"
+          },
+          {
+            "name": "Şiş",
+            "price": "18,00"
+          },
+          {
+            "name": "Tavuk Tenders",
+            "price": "15,00"
+          },
+          {
+            "name": "Tavuk Biftek",
+            "price": "22,00"
+          },
+          {
+            "name": "Şnitzel",
+            "price": "22,00"
+          },
+          {
+            "name": "Kuzu Şiş",
+            "price": "22,00"
+          },
+          {
+            "name": "Karışık Izgara",
+            "price": "28,00"
+          },
+          {
+            "name": "Dana Biftek",
+            "price": "24,00"
+          }
+        ]
+      },
+      "kids": {
+        "title": "Çocuk Menüsü",
+        "items": [
+          {
+            "name": "4 nugget veya kebap, patates kızartması ve Capri-Sun",
+            "price": "9,50"
+          }
+        ]
+      },
+      "soup": {
+        "title": "Çorba",
+        "items": [
+          {
+            "name": "Mercimek Çorbası",
+            "price": "6,00"
+          }
+        ]
+      },
+      "salads": {
+        "title": "Salatalar",
+        "items": [
+          {
+            "name": "Karışık Salata",
+            "price": "11,00"
+          },
+          {
+            "name": "Falafel Salata",
+            "price": "13,00"
+          },
+          {
+            "name": "Ton Balığı Salata",
+            "price": "14,00"
+          },
+          {
+            "name": "Kebap Salata",
+            "price": "13,00"
+          },
+          {
+            "name": "Tenders Salata",
+            "price": "13,00"
+          },
+          {
+            "name": "Tavuk Salata",
+            "price": "15,00"
+          }
+        ]
+      },
+      "desserts": {
+        "title": "Tatlılar",
+        "items": [
+          {
+            "name": "Baklava",
+            "note": "3 adet",
+            "price": "5,00"
+          },
+          {
+            "name": "Büyük Baklava",
+            "note": "",
+            "price": "5,00"
+          },
+          {
+            "name": "Kuru Pasta",
+            "note": "4 adet seçiminize göre",
+            "price": "5,00"
+          }
+        ]
+      },
+      "coffee": {
+        "title": "Kahve & Çay",
+        "items": [
+          {
+            "name": "Kahve",
+            "price": "3,00"
+          },
+          {
+            "name": "Espresso",
+            "price": "2,50"
+          },
+          {
+            "name": "Duble Espresso",
+            "price": "4,00"
+          },
+          {
+            "name": "Ginseng",
+            "price": "3,50"
+          },
+          {
+            "name": "Latte Macchiato",
+            "price": "3,50"
+          },
+          {
+            "name": "Sıcak Çikolata",
+            "price": "3,50"
+          },
+          {
+            "name": "Cappuccino",
+            "price": "3,50"
+          },
+          {
+            "name": "Sütlü Kahve",
+            "price": "3,00"
+          },
+          {
+            "name": "Siyah Çay",
+            "price": "2,50"
+          },
+          {
+            "name": "Nane Çayı",
+            "price": "2,50"
+          },
+          {
+            "name": "Papatya Çayı",
+            "price": "2,50"
+          }
+        ]
+      },
+      "drinks": {
+        "title": "İçecekler",
+        "groups": [
+          {
+            "label": "Kutu (33cl)",
+            "items": [
+              {
+                "name": "Coca-Cola Original",
+                "price": "3,00"
+              },
+              {
+                "name": "Coca-Cola Zero Sugar",
+                "price": "3,00"
+              },
+              {
+                "name": "Coca-Cola Cherry",
+                "price": "3,00"
+              },
+              {
+                "name": "Coca-Cola Vanille",
+                "price": "3,00"
+              },
+              {
+                "name": "Coca-Cola Lime",
+                "price": "3,00"
+              },
+              {
+                "name": "Fanta Orange",
+                "price": "3,00"
+              },
+              {
+                "name": "Fanta Exotic",
+                "price": "3,00"
+              },
+              {
+                "name": "Fanta Lemon",
+                "price": "3,00"
+              },
+              {
+                "name": "Fanta Strawberry",
+                "price": "3,00"
+              },
+              {
+                "name": "Fuze Tea",
+                "price": "3,00"
+              },
+              {
+                "name": "Schweppes Mojito",
+                "price": "3,00"
+              },
+              {
+                "name": "Schweppes Citrus",
+                "price": "3,00"
+              },
+              {
+                "name": "Oasis Tropical",
+                "price": "3,00"
+              },
+              {
+                "name": "Oasis Framboise",
+                "price": "3,00"
+              },
+              {
+                "name": "Chá Gelado de Pêssego",
+                "price": "3,00"
+              },
+              {
+                "name": "Tropical L'Original",
+                "price": "3,00"
+              },
+              {
+                "name": "Orangina",
+                "price": "3,00"
+              },
+              {
+                "name": "Sprite",
+                "price": "3,00"
+              },
+              {
+                "name": "7up",
+                "price": "3,00"
+              },
+              {
+                "name": "Ayran",
+                "price": "3,00"
+              },
+              {
+                "name": "Suco de Nabo Picante (Acı Şalgam)",
+                "price": "3,00"
+              }
+            ]
+          },
+          {
+            "label": "Şişe (50cl)",
+            "items": [
+              {
+                "name": "Coca-Cola",
+                "price": "4,00"
+              },
+              {
+                "name": "Coca-Cola Zero Sugar",
+                "price": "4,00"
+              },
+              {
+                "name": "Fanta Orange",
+                "price": "4,00"
+              },
+              {
+                "name": "Sprite",
+                "price": "4,00"
+              },
+              {
+                "name": "Fuze Tea",
+                "price": "4,00"
+              },
+              {
+                "name": "Chá Gelado de Pêssego",
+                "price": "4,00"
+              }
+            ]
+          },
+          {
+            "label": "Enerji İçeceği",
+            "items": [
+              {
+                "name": "Monster",
+                "price": "4,50"
+              },
+              {
+                "name": "Red Bull",
+                "price": "4,50"
+              },
+              {
+                "name": "Powerade",
+                "price": "4,50"
+              }
+            ]
+          },
+          {
+            "label": "Su (50cl)",
+            "items": [
+              {
+                "name": "Su",
+                "price": "2,50"
+              },
+              {
+                "name": "Maden Suyu",
+                "price": "3,50"
+              }
+            ]
+          },
+          {
+            "label": "San Pellegrino",
+            "items": [
+              {
+                "name": "Ginger",
+                "price": "4,00"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "reservations": {
+    "title": "Masa Ayır",
+    "subtitle": "Sizi ağırlamaktan mutluluk duyacağız. Masanızı online olarak rezerve edin veya bizimle doğrudan iletişime geçin.",
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta Adresi",
+      "phone": "Telefon Numarası",
+      "date": "Tarih",
+      "time": "Saat",
+      "guests": "Kişi Sayısı",
+      "guests_placeholder": "Seçiniz",
+      "message": "Mesaj veya özel istekler",
+      "submit": "Rezervasyonu Onayla",
+      "success": "Rezervasyonunuz gönderildi! E-posta ile onaylayacağız.",
+      "or": "veya"
+    },
+    "whatsapp": "WhatsApp ile Rezervasyon",
+    "info": {
+      "title": "Pratik Bilgiler",
+      "hours_title": "Çalışma Saatleri",
+      "hours": "Pazar – Perşembe: 10:30 – 23:00",
+      "hours2": "Cuma – Cumartesi: 10:30 – 01:00",
+      "location_title": "Adres",
+      "location": "Place Guillaume II 32 · 11 Rue Chimay — Lüksemburg",
+      "phone_title": "Telefon",
+      "phone": "+352 691 881 400"
+    }
+  },
+  "about": {
+    "title": "Hikayemiz",
+    "subtitle": "Lüksemburg'un merkezinde bir Türk hikayesi",
+    "story1": "Galata, adını altı asırdan uzun süredir İstanbul'u ve Boğaz'ı izleyen ünlü Galata Kulesi'nden alır. Lezzetlerimizi, Doğu ile Batı arasında köprü olan bu şehirden Lüksemburg'a taşıyoruz.",
+    "story2": "Şehrin kalbindeki iki şubemizde — Place Guillaume II ve Rue Chimay — fırınımız hiç durmaz: pide, lahmacun, pizza ve anında ızgara kebaplar; her zaman taze ve %100 helal malzemelerle.",
+    "story3": "Buradaki ortam samimi ve rahattır: terasta bir masa, ailece bir yemek ya da paket servis. Evde kalmayı tercih ederseniz Wolt, Uber Eats ve Wedely ile kapınıza getiriyoruz.",
+    "values_title": "Değerlerimiz",
+    "values": {
+      "authenticity": {
+        "title": "Özgünlük",
+        "desc": "İstanbul'un tarifleri ve lezzetleri, geleneğe uygun hazırlanır"
+      },
+      "quality": {
+        "title": "Kalite",
+        "desc": "Her gün taze malzemeler, %100 helal bir mutfakta"
+      },
+      "hospitality": {
+        "title": "Misafirperverlik",
+        "desc": "Türk misafirperverliği — sıcak ve samimi"
+      }
+    },
+    "team_title": "Ekibimiz",
+    "chef_name": "Şef Berat",
+    "chef_role": "Mutfak Şefi",
+    "chef_bio": "Gerçek lezzet yalnızca tariften değil, her detayın arkasındaki tutkudan gelir.",
+    "eyebrow": "Bizim hikayemiz",
+    "title_line1": "İstanbul'un",
+    "title_accent": "kalbinden",
+    "story_label": "bölüm I",
+    "values_label": "bizi yönlendiren",
+    "team_label": "mutfağımız",
+    "chef_caption": "Şef Berat · Galata Pizza & Pide"
+  },
+  "contact": {
+    "title": "İletişime Geçin",
+    "subtitle": "Her türlü soru ve isteğiniz için hizmetinizdeyiz",
+    "address_title": "Adres",
+    "address": "Place Guillaume II 32\nL-1648 Lüksemburg",
+    "phone_title": "Telefon",
+    "phone": "+352 691 881 400",
+    "email_title": "E-posta",
+    "email": "",
+    "hours_title": "Çalışma Saatleri",
+    "hours_weekday": "Pazar – Perşembe",
+    "social_title": "Bizi Takip Edin",
+    "form_title": "Mesaj Gönderin",
+    "form": {
+      "name": "İsim",
+      "email": "E-posta",
+      "subject": "Konu",
+      "message": "Mesaj",
+      "submit": "Gönder",
+      "success": "Mesajınız gönderildi! En kısa sürede yanıtlayacağız."
+    },
+    "hours_weekday_time": "10:30 – 23:00",
+    "hours_weekend": "Cuma – Cumartesi",
+    "hours_weekend_time": "10:30 – 01:00"
+  },
+  "footer": {
+    "tagline": "Lüksemburg'un kalbinde İstanbul lezzetleri",
+    "links_title": "Navigasyon",
+    "contact_title": "İletişim",
+    "social_title": "Sosyal Medya",
+    "rights": "Tüm hakları saklıdır.",
+    "made_in": "Lüksemburg'da ❤️ ile yapıldı"
+  }
+}

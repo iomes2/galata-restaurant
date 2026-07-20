@@ -1,0 +1,797 @@
+{
+  "nav": {
+    "home": "Início",
+    "menu": "Cardápio",
+    "reservations": "Reservas",
+    "about": "Sobre nós",
+    "contact": "Contato",
+    "reserve_cta": "Reservar uma mesa"
+  },
+  "hero": {
+    "eyebrow": "Cozinha turca & mediterrânea",
+    "scroll": "Descubra",
+    "tagline": "Uma experiência culinária",
+    "tagline2": "no coração de Luxemburgo",
+    "subtitle": "Sabores autênticos da culinária turca e mediterrânea, numa atmosfera de exceção.",
+    "cta_primary": "Reservar uma mesa",
+    "cta_secondary": "Explorar o cardápio"
+  },
+  "featured": {
+    "title": "Nossas especialidades",
+    "subtitle": "Pratos elaborados com paixão, com ingredientes cuidadosamente selecionados"
+  },
+  "about_preview": {
+    "label": "Nossa história",
+    "title": "Uma paixão transmitida de geração em geração",
+    "description": "Nascido em Istambul, o restaurante Galata traz a Luxemburgo os sabores autênticos e as tradições culinárias da Turquia. Cada prato conta uma história, cada ingrediente é escolhido com cuidado para oferecer uma experiência inesquecível.",
+    "cta": "Saiba mais"
+  },
+  "menu": {
+    "title": "Nosso Cardápio",
+    "subtitle": "Pizzas no forno, kebabs grelhados na hora e os clássicos da cozinha turca — tudo feito fresco todos os dias",
+    "highlights": {
+      "title": "Nossos favoritos",
+      "subtitle": "Os pratos que os nossos clientes mais pedem, direto da nossa cozinha em Luxemburgo",
+      "items": [
+        {
+          "name": "Pizza Galata",
+          "description": "Molho de tomate, mussarela, presunto de peru, molho doce e salame",
+          "price": "20,00",
+          "image": "/menu-pizza.jpg"
+        },
+        {
+          "name": "Adana Kebab",
+          "description": "Espetos de carne picante grelhados na brasa, servidos com arroz, salada fresca e batata frita",
+          "price": "18,00",
+          "image": "/menu-grill.jpg"
+        },
+        {
+          "name": "Lahmacun",
+          "description": "Massa fina e crocante, carne bovina moída temperada, servida com salada fresca e limão",
+          "price": "16,00",
+          "image": "/menu-lahmacun.jpg"
+        },
+        {
+          "name": "Baklava",
+          "description": "Massa filo crocante, pistache e calda de mel, servida com chá turco",
+          "price": "5,00",
+          "image": "/menu-baklava.jpg"
+        }
+      ]
+    },
+    "categories": {
+      "pizza": {
+        "title": "Pizzas",
+        "note": "Extras: carne 3,50€ · vegetais 2,50€ · queijo 2,50€ · ovo 2€ · jalapeños 2€ · presunto 3€",
+        "items": [
+          {
+            "name": "Margherita",
+            "description": "Molho de tomate, mussarela",
+            "priceM": "15",
+            "priceL": "26"
+          },
+          {
+            "name": "Classic",
+            "description": "Molho de tomate, mussarela, linguiça de carne, cogumelos, milho doce",
+            "priceM": "18",
+            "priceL": "29"
+          },
+          {
+            "name": "Tuna",
+            "description": "Molho de tomate, mussarela, atum, cebola",
+            "priceM": "17,5",
+            "priceL": "29"
+          },
+          {
+            "name": "Salami",
+            "description": "Molho de tomate, mussarela, salame",
+            "priceM": "17",
+            "priceL": "27"
+          },
+          {
+            "name": "Pizza Mix",
+            "description": "Molho de tomate, mussarela, linguiça de carne, cogumelos, azeitonas, pimentão verde e vermelho, milho doce",
+            "priceM": "19",
+            "priceL": "30"
+          },
+          {
+            "name": "Vegetarian",
+            "description": "Molho de tomate, mussarela, azeitonas, cogumelos, pimentão verde, milho doce",
+            "priceM": "17",
+            "priceL": "27"
+          },
+          {
+            "name": "Pizza Kebab",
+            "description": "Molho de tomate, carne de kebab, mussarela, cebola, tomate fresco",
+            "priceM": "19",
+            "priceL": "30"
+          },
+          {
+            "name": "Pizza Sucuk",
+            "description": "Molho de tomate, mussarela, linguiça turca (sucuk)",
+            "priceM": "16",
+            "priceL": "30"
+          },
+          {
+            "name": "Sovayarde",
+            "description": "Creme fraîche leve, mussarela, presunto de peru, batata, queijo de cabra",
+            "priceM": "18",
+            "priceL": "34"
+          },
+          {
+            "name": "Pizza Galata",
+            "description": "Molho de tomate, mussarela, presunto de peru, molho doce, salame",
+            "priceM": "20",
+            "priceL": "30"
+          },
+          {
+            "name": "Four Seasons Pizza",
+            "description": "Molho de tomate, mussarela, azeitonas, presunto, pimentões, cogumelos",
+            "priceM": "18",
+            "priceL": "29"
+          },
+          {
+            "name": "Four Cheese Pizza",
+            "description": "Creme fraîche leve, mussarela, queijo de cabra, cheddar, reblochon",
+            "priceM": "18",
+            "priceL": "29"
+          },
+          {
+            "name": "Pizza Favorite",
+            "description": "Molho de tomate, mussarela, linguiça de carne, pimentão, jalapeños, azeitonas",
+            "priceM": "18",
+            "priceL": "30"
+          },
+          {
+            "name": "Mushroom Pizza",
+            "description": "Molho de tomate, mussarela, cogumelos",
+            "priceM": "16",
+            "priceL": "27"
+          },
+          {
+            "name": "Hawaiian Pizza",
+            "description": "Molho de tomate ou creme fraîche, mussarela, presunto de peru, abacaxi",
+            "priceM": "17",
+            "priceL": "28"
+          },
+          {
+            "name": "Ham Pizza",
+            "description": "Molho de tomate, mussarela, presunto de peru",
+            "priceM": "18",
+            "priceL": "28"
+          },
+          {
+            "name": "BBQ Chicken",
+            "description": "Molho de tomate, frango BBQ, mussarela, cogumelos, azeitonas, pimentão verde, milho",
+            "priceM": "20",
+            "priceL": "32"
+          }
+        ]
+      },
+      "pide": {
+        "title": "Pide & Lahmacun",
+        "items": [
+          {
+            "name": "Cheese Pide",
+            "description": "Pide recheada com queijo",
+            "price": "15,00"
+          },
+          {
+            "name": "Minced Meat Pide",
+            "description": "Carne bovina moída, pimentão verde, tomate, cebola, salsa",
+            "price": "20,00"
+          },
+          {
+            "name": "Mixed Pide",
+            "description": "Carne bovina moída, pimentão, tomate, salsa, linguiça turca (sucuk), mussarela",
+            "price": "22,00"
+          },
+          {
+            "name": "Sucuk Pide",
+            "description": "Linguiça turca (sucuk), mussarela",
+            "price": "17,00"
+          },
+          {
+            "name": "Kuşbaşı Pide",
+            "description": "Vitela em cubos, pimentão, tomate, cebola, salsa",
+            "price": "20,00"
+          },
+          {
+            "name": "Lahmacun",
+            "description": "Carne bovina moída, cebola, pimentão, tomate, salsa",
+            "price": "16,00"
+          }
+        ]
+      },
+      "wraps": {
+        "title": "Sanduíches & Wraps",
+        "subtitle": "Servidos sozinhos ou em menu, com batata frita e refrigerante",
+        "items": [
+          {
+            "name": "Kebab",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Durum",
+            "priceSingle": "8,50",
+            "priceMenu": "14,50"
+          },
+          {
+            "name": "Cordon Bleu",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Linguiça Turca",
+            "priceSingle": "8,50",
+            "priceMenu": "14,00"
+          },
+          {
+            "name": "Adana Kebab",
+            "priceSingle": "9,50",
+            "priceMenu": "15,50"
+          },
+          {
+            "name": "Espetinho de Frango",
+            "priceSingle": "9,50",
+            "priceMenu": "15,00"
+          },
+          {
+            "name": "Kebab Pizza",
+            "priceSingle": "10,00",
+            "priceMenu": "16,00"
+          },
+          {
+            "name": "Köfte",
+            "priceSingle": "9,50",
+            "priceMenu": "15,50"
+          },
+          {
+            "name": "Falafel",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Sanduíche Mexicano",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Cevapcici de Carne",
+            "priceSingle": "10,00",
+            "priceMenu": "17,50"
+          },
+          {
+            "name": "Espetinho de Cordeiro",
+            "priceSingle": "10,50",
+            "priceMenu": "18,00"
+          }
+        ]
+      },
+      "burgers": {
+        "title": "Burgers",
+        "subtitle": "Servidos sozinhos ou em menu, com batata frita e refrigerante",
+        "items": [
+          {
+            "name": "Hambúrguer",
+            "priceSingle": "7,50",
+            "priceMenu": "12,50"
+          },
+          {
+            "name": "Cheeseburger",
+            "priceSingle": "8,50",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Tiras de Frango",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Chicken Burger",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Fish Burger",
+            "priceSingle": "8,00",
+            "priceMenu": "13,50"
+          },
+          {
+            "name": "Big Burger",
+            "priceSingle": "12,50",
+            "priceMenu": "18,00"
+          }
+        ]
+      },
+      "sides": {
+        "title": "Acompanhamentos",
+        "items": [
+          {
+            "name": "Nuggets",
+            "price": "7pcs 7,50€ / 11pcs 12,00€"
+          },
+          {
+            "name": "Asinhas de Frango",
+            "price": "6pcs 9,00€ / 8pcs 13,00€"
+          },
+          {
+            "name": "Caixa de Kebab",
+            "price": "10,00€"
+          },
+          {
+            "name": "Anéis de Cebola",
+            "price": "7pcs 6,00€ / 10pcs 8,00€"
+          },
+          {
+            "name": "Batata Frita",
+            "price": "Pequena 4,50€ / Grande 6,00€"
+          },
+          {
+            "name": "Tiras de Frango",
+            "price": "5pcs 7,50€ / 8pcs 11,00€"
+          },
+          {
+            "name": "Palitos de Mussarela",
+            "price": "5pcs 6,00€ / 8pcs 8,00€"
+          }
+        ]
+      },
+      "plates": {
+        "title": "Pratos",
+        "subtitle": "Servidos com arroz, salada fresca e batata frita",
+        "items": [
+          {
+            "name": "Kebab",
+            "price": "15,00"
+          },
+          {
+            "name": "Adana",
+            "price": "18,00"
+          },
+          {
+            "name": "Falafel",
+            "price": "15,00"
+          },
+          {
+            "name": "Köfte",
+            "price": "18,00"
+          },
+          {
+            "name": "Cevapcici",
+            "price": "18,00"
+          },
+          {
+            "name": "Mexicano",
+            "price": "15,00"
+          },
+          {
+            "name": "Nuggets",
+            "price": "13,00"
+          },
+          {
+            "name": "Asinhas de Frango",
+            "price": "16,00"
+          },
+          {
+            "name": "Fishburger",
+            "price": "17,00"
+          },
+          {
+            "name": "Frango ao Curry",
+            "price": "18,00"
+          },
+          {
+            "name": "Cheeseburger",
+            "price": "16,00"
+          },
+          {
+            "name": "Hambúrguer",
+            "price": "14,00"
+          },
+          {
+            "name": "Espetinho",
+            "price": "18,00"
+          },
+          {
+            "name": "Tiras de Frango",
+            "price": "15,00"
+          },
+          {
+            "name": "Bife de Frango",
+            "price": "22,00"
+          },
+          {
+            "name": "Escalope",
+            "price": "22,00"
+          },
+          {
+            "name": "Espetinho de Cordeiro",
+            "price": "22,00"
+          },
+          {
+            "name": "Grelhados Mistos",
+            "price": "28,00"
+          },
+          {
+            "name": "Bife de Carne",
+            "price": "24,00"
+          }
+        ]
+      },
+      "kids": {
+        "title": "Menu Infantil",
+        "items": [
+          {
+            "name": "4 nuggets ou kebab, batata frita e Capri-Sun",
+            "price": "9,50"
+          }
+        ]
+      },
+      "soup": {
+        "title": "Sopa",
+        "items": [
+          {
+            "name": "Sopa de Lentilha",
+            "price": "6,00"
+          }
+        ]
+      },
+      "salads": {
+        "title": "Saladas",
+        "items": [
+          {
+            "name": "Salada Mista",
+            "price": "11,00"
+          },
+          {
+            "name": "Salada de Falafel",
+            "price": "13,00"
+          },
+          {
+            "name": "Salada de Atum",
+            "price": "14,00"
+          },
+          {
+            "name": "Salada de Kebab",
+            "price": "13,00"
+          },
+          {
+            "name": "Salada de Tiras de Frango",
+            "price": "13,00"
+          },
+          {
+            "name": "Salada de Frango",
+            "price": "15,00"
+          }
+        ]
+      },
+      "desserts": {
+        "title": "Sobremesas",
+        "items": [
+          {
+            "name": "Baklava",
+            "note": "3 unidades",
+            "price": "5,00"
+          },
+          {
+            "name": "Baklava Grande",
+            "note": "",
+            "price": "5,00"
+          },
+          {
+            "name": "Kuru Pasta",
+            "note": "4 unidades à sua escolha",
+            "price": "5,00"
+          }
+        ]
+      },
+      "coffee": {
+        "title": "Café & Chá",
+        "items": [
+          {
+            "name": "Café",
+            "price": "3,00"
+          },
+          {
+            "name": "Espresso",
+            "price": "2,50"
+          },
+          {
+            "name": "Espresso Duplo",
+            "price": "4,00"
+          },
+          {
+            "name": "Ginseng",
+            "price": "3,50"
+          },
+          {
+            "name": "Latte Macchiato",
+            "price": "3,50"
+          },
+          {
+            "name": "Chocolate Quente",
+            "price": "3,50"
+          },
+          {
+            "name": "Cappuccino",
+            "price": "3,50"
+          },
+          {
+            "name": "Café com Leite",
+            "price": "3,00"
+          },
+          {
+            "name": "Chá Preto",
+            "price": "2,50"
+          },
+          {
+            "name": "Chá de Hortelã",
+            "price": "2,50"
+          },
+          {
+            "name": "Chá de Camomila",
+            "price": "2,50"
+          }
+        ]
+      },
+      "drinks": {
+        "title": "Bebidas",
+        "groups": [
+          {
+            "label": "Lata (33cl)",
+            "items": [
+              {
+                "name": "Coca-Cola Original",
+                "price": "3,00"
+              },
+              {
+                "name": "Coca-Cola Zero Sugar",
+                "price": "3,00"
+              },
+              {
+                "name": "Coca-Cola Cherry",
+                "price": "3,00"
+              },
+              {
+                "name": "Coca-Cola Vanille",
+                "price": "3,00"
+              },
+              {
+                "name": "Coca-Cola Lime",
+                "price": "3,00"
+              },
+              {
+                "name": "Fanta Orange",
+                "price": "3,00"
+              },
+              {
+                "name": "Fanta Exotic",
+                "price": "3,00"
+              },
+              {
+                "name": "Fanta Lemon",
+                "price": "3,00"
+              },
+              {
+                "name": "Fanta Strawberry",
+                "price": "3,00"
+              },
+              {
+                "name": "Fuze Tea",
+                "price": "3,00"
+              },
+              {
+                "name": "Schweppes Mojito",
+                "price": "3,00"
+              },
+              {
+                "name": "Schweppes Citrus",
+                "price": "3,00"
+              },
+              {
+                "name": "Oasis Tropical",
+                "price": "3,00"
+              },
+              {
+                "name": "Oasis Framboise",
+                "price": "3,00"
+              },
+              {
+                "name": "Chá Gelado de Pêssego",
+                "price": "3,00"
+              },
+              {
+                "name": "Tropical L'Original",
+                "price": "3,00"
+              },
+              {
+                "name": "Orangina",
+                "price": "3,00"
+              },
+              {
+                "name": "Sprite",
+                "price": "3,00"
+              },
+              {
+                "name": "7up",
+                "price": "3,00"
+              },
+              {
+                "name": "Ayran",
+                "price": "3,00"
+              },
+              {
+                "name": "Suco de Nabo Picante (Acı Şalgam)",
+                "price": "3,00"
+              }
+            ]
+          },
+          {
+            "label": "Garrafa (50cl)",
+            "items": [
+              {
+                "name": "Coca-Cola",
+                "price": "4,00"
+              },
+              {
+                "name": "Coca-Cola Zero Sugar",
+                "price": "4,00"
+              },
+              {
+                "name": "Fanta Orange",
+                "price": "4,00"
+              },
+              {
+                "name": "Sprite",
+                "price": "4,00"
+              },
+              {
+                "name": "Fuze Tea",
+                "price": "4,00"
+              },
+              {
+                "name": "Chá Gelado de Pêssego",
+                "price": "4,00"
+              }
+            ]
+          },
+          {
+            "label": "Energético",
+            "items": [
+              {
+                "name": "Monster",
+                "price": "4,50"
+              },
+              {
+                "name": "Red Bull",
+                "price": "4,50"
+              },
+              {
+                "name": "Powerade",
+                "price": "4,50"
+              }
+            ]
+          },
+          {
+            "label": "Água (50cl)",
+            "items": [
+              {
+                "name": "Água sem gás",
+                "price": "2,50"
+              },
+              {
+                "name": "Água com gás",
+                "price": "3,50"
+              }
+            ]
+          },
+          {
+            "label": "San Pellegrino",
+            "items": [
+              {
+                "name": "Ginger",
+                "price": "4,00"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "reservations": {
+    "title": "Reservar uma mesa",
+    "subtitle": "Será um prazer recebê-lo. Reserve sua mesa online ou entre em contato diretamente.",
+    "form": {
+      "name": "Nome completo",
+      "email": "Endereço de email",
+      "phone": "Telefone",
+      "date": "Data",
+      "time": "Horário",
+      "guests": "Número de pessoas",
+      "guests_placeholder": "Selecione",
+      "message": "Mensagem ou pedidos especiais",
+      "submit": "Confirmar reserva",
+      "success": "Sua reserva foi enviada! Confirmaremos por email.",
+      "or": "ou"
+    },
+    "whatsapp": "Reservar via WhatsApp",
+    "info": {
+      "title": "Informações práticas",
+      "hours_title": "Horários",
+      "hours": "Domingo – Quinta: 10h30 – 23h00",
+      "hours2": "Sexta – Sábado: 10h30 – 01h00",
+      "location_title": "Endereço",
+      "location": "Place Guillaume II 32 · 11 Rue Chimay — Luxemburgo",
+      "phone_title": "Telefone",
+      "phone": "+352 691 881 400"
+    }
+  },
+  "about": {
+    "title": "Nossa História",
+    "subtitle": "Uma história turca no centro de Luxemburgo",
+    "story1": "O Galata leva o nome da famosa Torre de Gálata, que há mais de seis séculos vigia Istambul e o Bósforo. É dessa cidade — ponte entre o Oriente e o Ocidente — que trazemos os nossos sabores para Luxemburgo.",
+    "story2": "Nas nossas duas casas no coração da cidade — na Place Guillaume II e na Rue Chimay — o forno não para: pide, lahmacun, pizzas e kebabs grelhados na hora, sempre com ingredientes frescos e 100% halal.",
+    "story3": "Aqui o espírito é descontraído e acolhedor: uma mesa na esplanada, uma refeição em família ou um pedido para levar. E se preferir ficar em casa, entregamos via Wolt, Uber Eats e Wedely.",
+    "values_title": "Nossos valores",
+    "values": {
+      "authenticity": {
+        "title": "Autenticidade",
+        "desc": "Receitas e sabores de Istambul, preparados como manda a tradição"
+      },
+      "quality": {
+        "title": "Qualidade",
+        "desc": "Ingredientes frescos todos os dias, numa cozinha 100% halal"
+      },
+      "hospitality": {
+        "title": "Hospitalidade",
+        "desc": "A arte turca de receber, calorosa e descontraída"
+      }
+    },
+    "team_title": "Nossa equipe",
+    "chef_name": "Chef Berat",
+    "chef_role": "Chef de cozinha",
+    "chef_bio": "O verdadeiro sabor não vem apenas da receita, mas da paixão por trás de cada detalhe.",
+    "eyebrow": "Nossa história",
+    "title_line1": "Do coração",
+    "title_accent": "de Istambul",
+    "story_label": "capítulo I",
+    "values_label": "o que nos guia",
+    "team_label": "nossa cozinha",
+    "chef_caption": "Chef Berat · Galata Pizza & Pide"
+  },
+  "contact": {
+    "title": "Fale conosco",
+    "subtitle": "Estamos à sua disposição para qualquer dúvida ou solicitação",
+    "address_title": "Endereço",
+    "address": "Place Guillaume II 32\nL-1648 Luxemburgo",
+    "phone_title": "Telefone",
+    "phone": "+352 691 881 400",
+    "email_title": "Email",
+    "email": "",
+    "hours_title": "Horários de funcionamento",
+    "hours_weekday": "Domingo – Quinta",
+    "social_title": "Siga-nos",
+    "form_title": "Enviar mensagem",
+    "form": {
+      "name": "Nome",
+      "email": "Email",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "submit": "Enviar",
+      "success": "Mensagem enviada! Responderemos o mais brevemente possível."
+    },
+    "hours_weekday_time": "10h30 – 23h00",
+    "hours_weekend": "Sexta – Sábado",
+    "hours_weekend_time": "10h30 – 01h00"
+  },
+  "footer": {
+    "tagline": "Sabores de Istambul no coração do Luxemburgo",
+    "links_title": "Navegação",
+    "contact_title": "Contato",
+    "social_title": "Redes sociais",
+    "rights": "Todos os direitos reservados.",
+    "made_in": "Feito com ❤️ no Luxemburgo"
+  }
+}
